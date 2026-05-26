@@ -1,3 +1,3 @@
 Blanca
 Campos
-Mascote
+Masc
