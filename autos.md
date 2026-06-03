@@ -7,3 +7,6 @@ Esto es para raul
 mercedes
 BYD
 MG
+Audi
+McLaren
+Shelby
